@@ -2,8 +2,11 @@
 ## Main Menu
 ![](https://sun9-38.userapi.com/impg/nlX3wuUvNR_ltDdPWTmJazsaXlAqzObW2bvlDA/--ZjlrKw5EA.jpg?size=1155x648&quality=96&sign=149a446a33f48c6a8cca6c7995449395&type=album)
 Начать игру - начинает игровой процесс
+
 Загрузка игры - загружает файл сохранения для продолжения игрового процесса
+
 Настройки - переходит в меню настроек
+
 ## Settings
 ## Player Interface
 Health Bar - находится в левой верхней части экрана, показывает здоровье игрока в данный момент
